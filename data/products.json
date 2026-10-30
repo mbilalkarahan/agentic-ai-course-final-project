@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": "k1",
+      "name": "Mercedes Kart",
+      "logo": "🚗",
+      "aidat": 1000,
+      "min_limit": 20000,
+      "max_limit": 100000
+    },
+    {
+      "id": "k2",
+      "name": "Gold Kart",
+      "logo": "🏆",
+      "aidat": 500,
+      "min_limit": 10000,
+      "max_limit": 50000
+    },
+    {
+      "id": "k3",
+      "name": "Platinum Kart",
+      "logo": "💎",
+      "aidat": 750,
+      "min_limit": 15000,
+      "max_limit": 75000
+    },
+    {
+      "id": "k4",
+      "name": "Classic Kart",
+      "logo": "⭐",
+      "aidat": 250,
+      "min_limit": 5000,
+      "max_limit": 25000
+    },
+    {
+      "id": "k5",
+      "name": "Business Kart",
+      "logo": "💼",
+      "aidat": 600,
+      "min_limit": 12000,
+      "max_limit": 60000
+    },
+    {
+      "id": "k6",
+      "name": "Travel Kart",
+      "logo": "✈️",
+      "aidat": 550,
+      "min_limit": 10000,
+      "max_limit": 55000
+    },
+    {
+      "id": "k7",
+      "name": "Shopping Kart",
+      "logo": "🛍️",
+      "aidat": 400,
+      "min_limit": 8000,
+      "max_limit": 40000
+    },
+    {
+      "id": "k8",
+      "name": "Fuel Kart",
+      "logo": "⛽",
+      "aidat": 300,
+      "min_limit": 6000,
+      "max_limit": 30000
+    },
+    {
+      "id": "k9",
+      "name": "Food Kart",
+      "logo": "🍽️",
+      "aidat": 350,
+      "min_limit": 7000,
+      "max_limit": 35000
+    },
+    {
+      "id": "k10",
+      "name": "Entertainment Kart",
+      "logo": "🎬",
+      "aidat": 450,
+      "min_limit": 9000,
+      "max_limit": 45000
+    },
+    {
+      "id": "k11",
+      "name": "Health Kart",
+      "logo": "🏥",
+      "aidat": 375,
+      "min_limit": 7500,
+      "max_limit": 37500
+    },
+    {
+      "id": "k12",
+      "name": "Education Kart",
+      "logo": "📚",
+      "aidat": 325,
+      "min_limit": 6500,
+      "max_limit": 32500
+    }
+  ]
+}

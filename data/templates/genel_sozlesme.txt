@@ -1,0 +1,40 @@
+KREDİ KARTI BAŞVURU SÖZLEŞMESİ
+================================
+
+Sözleşme Tarihi: {TARIH}
+Başvuru No: {BASVURU_NO}
+
+MÜŞTERİ BİLGİLERİ
+-----------------
+Ad Soyad: {AD_SOYAD}
+Müşteri No: {MUSTERI_NO}
+Adres: {ADRES}
+
+KART BİLGİLERİ
+--------------
+Kart Türü: {KART_LOGO} {KART_ADI}
+Onaylanan Limit: {LIMIT} TL
+Yıllık Aidat: {AIDAT} TL
+
+GENEL HÜKÜMLER
+--------------
+1. İşbu sözleşme, banka ile müşteri arasında kredi kartı kullanımına ilişkin hak ve yükümlülükleri düzenler.
+2. Müşteri, kredi kartını yasalara uygun şekilde kullanmayı kabul eder.
+3. Kart limiti, bankanın takdir yetkisine göre değiştirilebilir.
+4. Ödemelerin zamanında yapılmaması durumunda gecikme faizi uygulanır.
+5. Kart yıllık aidatı, hesap kesim tarihine yansıtılacaktır.
+6. Kart kaybolması veya çalınması durumunda derhal banka ile iletişime geçilmelidir.
+7. Ekstre, her ayın hesap kesim tarihinde oluşturulur ve son ödeme tarihine kadar ödenmelidir.
+8. Minimum ödeme tutarı, ekstrenin %20'sidir.
+9. Nakit avans işlemlerinde, çekim tarihinden itibaren faiz işler.
+10. Taksitli işlemlerde, vade farkı uygulanabilir.
+
+İMZA BÖLÜMÜ
+-----------
+Müşteri, yukarıda belirtilen tüm hükümleri okumuş ve kabul etmiştir.
+
+Müşteri Adı Soyadı: {AD_SOYAD}
+İmza: _________________
+
+Banka Yetkilisi
+İmza: _________________

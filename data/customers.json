@@ -1,0 +1,404 @@
+{
+  "customers": [
+    {
+      "musteri_no": "1001",
+      "ad_soyad": "Ahmet Yılmaz",
+      "dogum_tarihi": "1985-03-15",
+      "cep_tel": "05321234567",
+      "ev_adresi": "Atatürk Mah. Cumhuriyet Cad. No: 10, Kadıköy, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1002",
+      "ad_soyad": "Ayşe Demir",
+      "dogum_tarihi": "2006-07-20",
+      "cep_tel": "05339876543",
+      "ev_adresi": "Fatih Mah. İnönü Sok. No: 5, Üsküdar, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1003",
+      "ad_soyad": "Mehmet Kaya",
+      "dogum_tarihi": "1990-11-08",
+      "cep_tel": "05345556677",
+      "ev_adresi": "Cumhuriyet Mah. Gazi Cad. No: 22, Beşiktaş, İstanbul",
+      "calisma_durumu": "Belirsiz"
+    },
+    {
+      "musteri_no": "1004",
+      "ad_soyad": "Fatma Şahin",
+      "dogum_tarihi": "1988-05-12",
+      "cep_tel": "",
+      "ev_adresi": "Yeni Mah. Barış Sok. No: 8, Maltepe, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1005",
+      "ad_soyad": "Ali Öztürk",
+      "dogum_tarihi": "1960-09-25",
+      "cep_tel": "05351112233",
+      "ev_adresi": "Merkez Mah. Atatürk Cad. No: 15, Kartal, İstanbul",
+      "calisma_durumu": "Emekli"
+    },
+    {
+      "musteri_no": "1006",
+      "ad_soyad": "Zeynep Arslan",
+      "dogum_tarihi": "1992-01-30",
+      "cep_tel": "05364445566",
+      "ev_adresi": "Bahçelievler Mah. Çiçek Sok. No: 3, Pendik, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1007",
+      "ad_soyad": "Burak Yıldız",
+      "dogum_tarihi": "1995-06-18",
+      "cep_tel": "05377778899",
+      "ev_adresi": "Güneşli Mah. Yılmaz Cad. No: 7, Bakırköy, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1008",
+      "ad_soyad": "Elif Koç",
+      "dogum_tarihi": "1987-12-03",
+      "cep_tel": "05382223344",
+      "ev_adresi": "Bağlar Mah. Mimar Sok. No: 12, Beykoz, İstanbul",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1009",
+      "ad_soyad": "Caner Erkin",
+      "dogum_tarihi": "1993-04-22",
+      "cep_tel": "05396667788",
+      "ev_adresi": "Sahil Mah. Deniz Cad. No: 20, Sarıyer, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1010",
+      "ad_soyad": "Selin Aydın",
+      "dogum_tarihi": "1991-08-14",
+      "cep_tel": "05401112233",
+      "ev_adresi": "Tepe Mah. Dağ Sok. No: 6, Şişli, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1011",
+      "ad_soyad": "Emre Kara",
+      "dogum_tarihi": "2007-02-10",
+      "cep_tel": "05414445566",
+      "ev_adresi": "Çamlık Mah. Orman Cad. No: 9, Eyüp, İstanbul",
+      "calisma_durumu": "Öğrenci"
+    },
+    {
+      "musteri_no": "1012",
+      "ad_soyad": "Deniz Yurt",
+      "dogum_tarihi": "1989-07-07",
+      "cep_tel": "",
+      "ev_adresi": "Kültür Mah. Sanat Sok. No: 4, Kağıthane, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1013",
+      "ad_soyad": "Gizem Polat",
+      "dogum_tarihi": "1994-03-28",
+      "cep_tel": "05427778899",
+      "ev_adresi": "Yeşil Mah. Doğa Cad. No: 11, Sultanbeyli, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1014",
+      "ad_soyad": "Hakan Çelik",
+      "dogum_tarihi": "1986-10-16",
+      "cep_tel": "05432223344",
+      "ev_adresi": "Merkez Mah. Hürriyet Cad. No: 18, Sancaktepe, İstanbul",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1015",
+      "ad_soyad": "İpek Güneş",
+      "dogum_tarihi": "1996-05-05",
+      "cep_tel": "05446667788",
+      "ev_adresi": "Barış Mah. Zafer Sok. No: 2, Tuzla, İstanbul",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1016",
+      "ad_soyad": "Kemal Özer",
+      "dogum_tarihi": "1962-11-20",
+      "cep_tel": "05451112233",
+      "ev_adresi": "Emek Mah. İşçi Cad. No: 14, Gebze, Kocaeli",
+      "calisma_durumu": "Emekli"
+    },
+    {
+      "musteri_no": "1017",
+      "ad_soyad": "Leyla Acar",
+      "dogum_tarihi": "1990-09-09",
+      "cep_tel": "05464445566",
+      "ev_adresi": "Ufuk Mah. Işık Sok. No: 7, Darıca, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1018",
+      "ad_soyad": "Murat Tekin",
+      "dogum_tarihi": "1984-02-14",
+      "cep_tel": "05477778899",
+      "ev_adresi": "Karanfil Mah. Gül Cad. No: 25, İzmit, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1019",
+      "ad_soyad": "Nihan Özdemir",
+      "dogum_tarihi": "1997-06-30",
+      "cep_tel": "05482223344",
+      "ev_adresi": "Papatya Mah. Lale Sok. No: 1, Derince, Kocaeli",
+      "calisma_durumu": "Belirsiz"
+    },
+    {
+      "musteri_no": "1020",
+      "ad_soyad": "Oğuzhan Fidan",
+      "dogum_tarihi": "1988-12-25",
+      "cep_tel": "05496667788",
+      "ev_adresi": "Çınar Mah. Meşe Cad. No: 16, Körfez, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1021",
+      "ad_soyad": "Pınar Bulut",
+      "dogum_tarihi": "1993-08-08",
+      "cep_tel": "05501112233",
+      "ev_adresi": "Gökkuşağı Mah. Renk Sok. No: 5, Kartepe, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1022",
+      "ad_soyad": "Rıza Kaptan",
+      "dogum_tarihi": "1975-04-17",
+      "cep_tel": "05514445566",
+      "ev_adresi": "Liman Mah. Denizci Cad. No: 30, Karamürsel, Kocaeli",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1023",
+      "ad_soyad": "Sibel Yalçın",
+      "dogum_tarihi": "1991-01-11",
+      "cep_tel": "05527778899",
+      "ev_adresi": "Yıldız Mah. Ay Sok. No: 8, Başiskele, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1024",
+      "ad_soyad": "Tolga Saraç",
+      "dogum_tarihi": "1987-07-21",
+      "cep_tel": "",
+      "ev_adresi": "Atatürk Mah. Cumhuriyet Cad. No: 19, Gölcük, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1025",
+      "ad_soyad": "Ülkü Ersoy",
+      "dogum_tarihi": "1995-10-03",
+      "cep_tel": "05532223344",
+      "ev_adresi": "Şair Mah. Edebiyat Sok. No: 12, Dilovası, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1026",
+      "ad_soyad": "Volkan Ateş",
+      "dogum_tarihi": "1982-03-19",
+      "cep_tel": "05546667788",
+      "ev_adresi": "Maden Mah. Enerji Cad. No: 22, Hereke, Kocaeli",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1027",
+      "ad_soyad": "Yasemin Taş",
+      "dogum_tarihi": "1998-11-27",
+      "cep_tel": "05551112233",
+      "ev_adresi": "Kumsal Mah. Deniz Sok. No: 3, Kandıra, Kocaeli",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1028",
+      "ad_soyad": "Cem Özkan",
+      "dogum_tarihi": "1992-05-15",
+      "cep_tel": "05564445566",
+      "ev_adresi": "Zafer Mah. Barış Cad. No: 17, Arifiye, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1029",
+      "ad_soyad": "Dilek Mor",
+      "dogum_tarihi": "1989-09-02",
+      "cep_tel": "05577778899",
+      "ev_adresi": "Renk Mah. Boya Sok. No: 6, Erenler, Sakarya",
+      "calisma_durumu": "Belirsiz"
+    },
+    {
+      "musteri_no": "1030",
+      "ad_soyad": "Erdem Ak",
+      "dogum_tarihi": "1985-06-08",
+      "cep_tel": "05582223344",
+      "ev_adresi": "Karanlık Mah. Işık Cad. No: 21, Serdivan, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1031",
+      "ad_soyad": "Figen Göz",
+      "dogum_tarihi": "1994-12-12",
+      "cep_tel": "05596667788",
+      "ev_adresi": "Görüş Mah. Bakış Sok. No: 9, Adapazarı, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1032",
+      "ad_soyad": "Gökhan Su",
+      "dogum_tarihi": "1986-08-23",
+      "cep_tel": "05601112233",
+      "ev_adresi": "Akarsu Mah. Dere Cad. No: 14, Akyazı, Sakarya",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1033",
+      "ad_soyad": "Hande Kılıç",
+      "dogum_tarihi": "1997-02-28",
+      "cep_tel": "05614445566",
+      "ev_adresi": "Bıçak Mah. Keskin Sok. No: 4, Hendek, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1034",
+      "ad_soyad": "İbrahim Çay",
+      "dogum_tarihi": "1963-04-04",
+      "cep_tel": "05627778899",
+      "ev_adresi": "Demlik Mah. Fincan Cad. No: 11, Karasu, Sakarya",
+      "calisma_durumu": "Emekli"
+    },
+    {
+      "musteri_no": "1035",
+      "ad_soyad": "Janset Gül",
+      "dogum_tarihi": "1990-07-17",
+      "cep_tel": "05632223344",
+      "ev_adresi": "Çiçek Mah. Bahçe Sok. No: 7, Sapanca, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1036",
+      "ad_soyad": "Kadir Kök",
+      "dogum_tarihi": "1983-10-31",
+      "cep_tel": "05646667788",
+      "ev_adresi": "Ağaç Mah. Orman Cad. No: 28, Ferizli, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1037",
+      "ad_soyad": "Merve Deniz",
+      "dogum_tarihi": "1996-01-06",
+      "cep_tel": "05651112233",
+      "ev_adresi": "Dalga Mah. Okyanus Sok. No: 2, Kaynarca, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1038",
+      "ad_soyad": "Nuri Toprak",
+      "dogum_tarihi": "1978-05-24",
+      "cep_tel": "05664445566",
+      "ev_adresi": "Verimli Mah. Ürün Cad. No: 33, Taraklı, Sakarya",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1039",
+      "ad_soyad": "Oya Bora",
+      "dogum_tarihi": "1991-11-13",
+      "cep_tel": "",
+      "ev_adresi": "Rüzgar Mah. Fırtına Sok. No: 10, Geyve, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1040",
+      "ad_soyad": "Poyraz Kaya",
+      "dogum_tarihi": "1988-03-01",
+      "cep_tel": "05677778899",
+      "ev_adresi": "Dağ Mah. Tepe Cad. No: 26, Pamukova, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1041",
+      "ad_soyad": "Rana Şimşek",
+      "dogum_tarihi": "1999-06-19",
+      "cep_tel": "05682223344",
+      "ev_adresi": "Yıldırım Mah. Şimşek Sok. No: 1, Söğütlü, Sakarya",
+      "calisma_durumu": "Belirsiz"
+    },
+    {
+      "musteri_no": "1042",
+      "ad_soyad": "Soner Uçar",
+      "dogum_tarihi": "1984-09-26",
+      "cep_tel": "05696667788",
+      "ev_adresi": "Uçuş Mah. Kanat Cad. No: 15, Kocaali, Sakarya",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1043",
+      "ad_soyad": "Tülin Yağmur",
+      "dogum_tarihi": "1993-12-09",
+      "cep_tel": "05701112233",
+      "ev_adresi": "Bulut Mah. Damlı Sok. No: 8, Akçakoca, Düzce",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1044",
+      "ad_soyad": "Ufuk Güneş",
+      "dogum_tarihi": "1980-02-22",
+      "cep_tel": "05714445566",
+      "ev_adresi": "Güneş Mah. Işık Cad. No: 40, Cumayeri, Düzce",
+      "calisma_durumu": "Serbest"
+    },
+    {
+      "musteri_no": "1045",
+      "ad_soyad": "Vildan Çiçek",
+      "dogum_tarihi": "1995-08-05",
+      "cep_tel": "05727778899",
+      "ev_adresi": "Bahçe Mah. Çiçek Sok. No: 13, Gölyaka, Düzce",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1046",
+      "ad_soyad": "Yavuz Kartal",
+      "dogum_tarihi": "1987-04-11",
+      "cep_tel": "05732223344",
+      "ev_adresi": "Kartal Mah. Yuva Cad. No: 27, Gümüşova, Düzce",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1047",
+      "ad_soyad": "Aysel Deniz",
+      "dogum_tarihi": "1964-07-28",
+      "cep_tel": "05746667788",
+      "ev_adresi": "Sahil Mah. Kıyı Sok. No: 5, Yığılca, Düzce",
+      "calisma_durumu": "Emekli"
+    },
+    {
+      "musteri_no": "1048",
+      "ad_soyad": "Berkay Yurt",
+      "dogum_tarihi": "2008-03-14",
+      "cep_tel": "05751112233",
+      "ev_adresi": "Öğrenci Mah. Okul Cad. No: 2, Çilimli, Düzce",
+      "calisma_durumu": "Öğrenci"
+    },
+    {
+      "musteri_no": "1049",
+      "ad_soyad": "Cansu Öz",
+      "dogum_tarihi": "1992-10-18",
+      "cep_tel": "05764445566",
+      "ev_adresi": "Merkez Mah. Ana Sok. No: 19, Kaynaşlı, Düzce",
+      "calisma_durumu": "Sigortalı"
+    },
+    {
+      "musteri_no": "1050",
+      "ad_soyad": "Dorukhan Ateş",
+      "dogum_tarihi": "1989-01-25",
+      "cep_tel": "05777778899",
+      "ev_adresi": "Ateş Mah. Kor Cad. No: 31, Bolu Merkez, Bolu",
+      "calisma_durumu": "Sigortalı"
+    }
+  ]
+}

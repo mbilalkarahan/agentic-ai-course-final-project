@@ -1,0 +1,23 @@
+# Requirements - Kredi Kartı Başvuru Agent Sistemi (LangChain + Ollama + FAISS RAG)
+
+# LangChain Core
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-ollama>=0.1.0
+
+# Ollama için
+ollama>=0.1.0
+
+# Veri işleme için
+pandas>=2.0.0
+
+# Utility
+python-dotenv>=1.0.0
+
+# Pydantic (LangChain için gerekli)
+pydantic>=2.0.0
+
+# FAISS RAG için
+faiss-cpu>=1.7.0
+torch>=2.0.0
+transformers>=4.51.0
